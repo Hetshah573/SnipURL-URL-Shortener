@@ -1,4 +1,4 @@
-# ✂ SnipURL — Production-Grade URL Shortener
+# SnipURL — Production-Grade URL Shortener
 
 > A full-stack URL shortening platform built with **Node.js**, **Express v5**, **MongoDB**, **Redis / BullMQ**, and **EJS** — featuring JWT & bcrypt auth, CSRF protection, Zod validation, Pino structured logging, Redis caching, async click queueing, webhooks, QR codes, rich analytics, and a Swagger-documented REST API.
 
